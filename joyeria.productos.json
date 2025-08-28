@@ -1,0 +1,26 @@
+[{
+  "_id": {
+    "$oid": "68afa16752ced40fa18491c5"
+  },
+  "nombre": "aros",
+  "precio": 5000,
+  "cantidad": 10
+},
+{
+  "_id": {
+    "$oid": "68afa24952ced40fa18491c7"
+  },
+  "nombre": "anillos",
+  "precio": 4500,
+  "cantidad": 5,
+  "tipo": "acero_quirurguico_plata_acero_dorado"
+},
+{
+  "_id": {
+    "$oid": "68afa32852ced40fa18491c9"
+  },
+  "nombre": "pulseras",
+  "precio": 6000,
+  "cantidad": 5,
+  "tipo": "acero_blanco_plata"
+}]
